@@ -1,0 +1,15 @@
+{
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "name": "real-estate-gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1"
+  }
+}
